@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Performance Prediction using Machine Learning
 
 A beginner-friendly B.Tech CSE / AI-ML mini-project. It predicts a student's **estimated exam score (0–100)** from study habits and learning indicators using supervised machine learning.
@@ -111,3 +112,6 @@ git push -u origin main
 ```
 
 Replace `YOUR-USERNAME` with your GitHub username and use the repository URL shown by GitHub.
+=======
+# Student-performance-
+>>>>>>> 288db3fa902c5235ca8cf2f4d18b5cc6407a7536
