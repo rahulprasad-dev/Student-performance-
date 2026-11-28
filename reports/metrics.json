@@ -1,0 +1,18 @@
+{
+  "best_model": "Linear Regression",
+  "test_rows": 140,
+  "train_rows": 560,
+  "metrics": {
+    "Linear Regression": {
+      "MAE": 6.428,
+      "RMSE": 8.174,
+      "R2": 0.645
+    },
+    "Random Forest": {
+      "MAE": 6.656,
+      "RMSE": 8.565,
+      "R2": 0.61
+    }
+  },
+  "note": "Metrics are from a synthetic demonstration dataset, not real student records."
+}
